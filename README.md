@@ -19,3 +19,4 @@ Env:
 - `SOUQ_EMBEDDER=auto|e5|hash`, `SOUQ_CACHE_TTL=3600`, `REDIS_URL` (optional), `OPENAI_API_KEY` (optional reply rewriting; still price-guarded).
 
 Catalog prices/reviews are illustrative samples, not live scraped data.
+ Live Link: https://souq-smart-9dmijncwshrftpon9iblzt.streamlit.app/
